@@ -6,16 +6,10 @@
   "private": false,
   "type": "module",
   "files": [
-    "dist",
+    "dist/**/*",
     "README.md",
     "package.json"
   ],
-  "exports": {
-    ".": {
-      "import": "./dist/index.js",
-      "types": "./dist/index.d.ts"
-    }
-  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "mastra dev",
